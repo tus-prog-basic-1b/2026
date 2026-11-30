@@ -7482,7 +7482,7 @@
 </span></code></pre></div>
 <h2 id="3">演習課題3：サイコロゲームの得点集計（デバッグ）<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
 <p><strong>ファイル名：<code>week11/exercises/exe11_3.c</code></strong></p>
-<p>3人のプレイヤーが5回ずつサイコロを振った結果を集計するゲームです。今回はデバッグ時に結果を再現できるよう、シードを固定(srand(1);)を使用して固定の出目を使用します。</p>
+<p>3人のプレイヤーが5回ずつサイコロを振った結果を集計するゲームです。今回はデバッグ時に結果を再現できるよう、固定の出目を使用します。</p>
 <h3 id="_6">仕様<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
 <ul>
 <li>各プレイヤーの出目は1～6です。得点は出目の合計に、最も多く出現した目の出現回数の2倍を加えた値です。</li>
@@ -7545,7 +7545,8 @@
 </span></code></pre></div>
 <p>さらに、Alice の出目を <code>{6, 6, 6, 1, 1}</code> に変更すると Alice と Bob はともに26点となり、勝者は Alice となることを確認してください。</p>
 <h3 id="_9">発展（任意）<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
-<p>デバッグ完了後、<code>rand</code> と <code>srand</code> を利用して出目をランダムに生成するよう拡張してください。固定データで正しく動くことを確認してから乱数を導入しましょう。</p>
+<p>デバッグ完了後、<code>rand</code> と <code>srand</code> を利用して出目をランダムに生成するよう拡張してください。固定データで正しく動くことを確認してから乱数を導入しましょう。
+開発時は，シードを固定するために(srand(1);)を使用すると開発がしやすいです。（同点は自分で作り出す必要があります）</p>
 <h2 id="_10">コンパイルと実行<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nb">cd</span><span class="w"> </span>week11/exercises
 </span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>gcc<span class="w"> </span>-Wall<span class="w"> </span>-Wextra<span class="w"> </span>exe11_1.c<span class="w"> </span>-o<span class="w"> </span>exe11_1

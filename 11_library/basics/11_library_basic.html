@@ -14,7 +14,7 @@
         <link rel="prev" href="../lectures/11_library.html">
       
       
-        <link rel="next" href="../../units/practical-guides/index.html">
+        <link rel="next" href="./11_library_basic2.html">
       
       
         
@@ -4308,6 +4308,8 @@
       
         
       
+        
+      
     
     
     
@@ -4437,7 +4439,7 @@
   <a href="#3" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        基礎演習3：文字列を大文字に変換する（デバッグ）
+        基礎演習3：文字列を小文字に変換する（デバッグ）
       </span>
     </span>
   </a>
@@ -4470,6 +4472,33 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./11_library_basic2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  第11回 基礎演習2：文字列の長さと実行時間の比較
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -6988,7 +7017,7 @@
   <a href="#3" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        基礎演習3：文字列を大文字に変換する（デバッグ）
+        基礎演習3：文字列を小文字に変換する（デバッグ）
       </span>
     </span>
   </a>
@@ -7034,9 +7063,9 @@
 
 <p><a href="../../units/lecture11/index.html">この回の教材一覧</a></p>
 <h1 id="11">第11回 基礎演習：ライブラリの活用<a class="headerlink" href="#11" title="Permanent link">&para;</a></h1>
-<p>各問題の指定されたファイルを <code>week11/exercises/</code> に作成してください。入力例以外でも正しく動作することを確認してください。</p>
+<p>各問題の指定されたファイルを <code>week11/basics/</code> に作成してください。入力例以外でも正しく動作することを確認してください。</p>
 <h2 id="1">基礎演習1：文字列の長さと比較<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
-<p><strong>ファイル名：<code>week11/exercises/exe11_l_1.c</code></strong></p>
+<p><strong>ファイル名：<code>week11/basics/exe11_l_1.c</code></strong></p>
 <p>半角英数字からなる文字列を1つ入力し、長さを表示してください。文字列が <code>apple</code> と一致する場合は <code>OK</code>、それ以外は <code>NG</code> を表示してください。</p>
 <ul>
 <li>変数：<code>char word[101]</code></li>
@@ -7051,7 +7080,7 @@
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>OK
 </span></code></pre></div>
 <h2 id="2">基礎演習2：文字列の連結<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
-<p><strong>ファイル名：<code>week11/exercises/exe11_l_2.c</code></strong></p>
+<p><strong>ファイル名：<code>week11/basics/exe11_l_2.c</code></strong></p>
 <p>次の1行で書かれたプログラムを、処理内容を変えずに適切に改行・インデントしてください。実行結果も確認してください。</p>
 <div class="language-c highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;stdio.h&gt;</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;string.h&gt;</span>
@@ -7060,9 +7089,9 @@
 <p>出力例：</p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>C Language
 </span></code></pre></div>
-<h2 id="3">基礎演習3：文字列を大文字に変換する（デバッグ）<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
-<p><strong>ファイル名：<code>week11/exercises/exe11_l_3.c</code></strong></p>
-<p>半角英数字の文字列を入力し、すべての英字を大文字に変換した文字列を表示するプログラムです。現在は変換が反映されません。原因を調べ、修正してください。</p>
+<h2 id="3">基礎演習3：文字列を小文字に変換する（デバッグ）<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
+<p><strong>ファイル名：<code>week11/basics/exe11_l_3.c</code></strong></p>
+<p>半角英数字の文字列を入力し、すべての英字を小文字に変換した文字列を表示するプログラムです。現在は変換が反映されません。原因を調べ、修正してください。</p>
 <div class="language-c highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;stdio.h&gt;</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;ctype.h&gt;</span>
 </span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>
@@ -7070,7 +7099,7 @@
 </span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">word</span><span class="p">[</span><span class="mi">101</span><span class="p">];</span>
 </span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">    </span><span class="n">scanf</span><span class="p">(</span><span class="s">"%100s"</span><span class="p">,</span><span class="w"> </span><span class="n">word</span><span class="p">);</span>
 </span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">word</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="sc">'\0'</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">        </span><span class="n">toupper</span><span class="p">(</span><span class="n">word</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">        </span><span class="n">tolower</span><span class="p">(</span><span class="n">word</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span>
 </span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">    </span><span class="p">}</span>
 </span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">"%s</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="n">word</span><span class="p">);</span>
 </span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
@@ -7080,10 +7109,10 @@
 <div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>abc123DeF
 </span></code></pre></div>
 <p>期待する出力：</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>ABC123DEF
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>abc123def
 </span></code></pre></div>
 <h2 id="42">基礎演習4：2点間の距離（デバッグ）<a class="headerlink" href="#42" title="Permanent link">&para;</a></h2>
-<p><strong>ファイル名：<code>week11/exercises/exe11_l_4.c</code></strong></p>
+<p><strong>ファイル名：<code>week11/basics/exe11_l_4.c</code></strong></p>
 <p>平面上の2点の座標を入力し、ユークリッド距離を小数点以下3桁で表示するプログラムです。計算式に誤りがあります。<code>pow</code> と <code>sqrt</code> を使った正しい計算になるよう修正してください。</p>
 <p>距離は、x座標の差の2乗とy座標の差の2乗を足し、その平方根を取って求めます。</p>
 <div class="language-c highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;stdio.h&gt;</span>
@@ -7106,12 +7135,12 @@
 <div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>5.000
 </span></code></pre></div>
 <p>コンパイル時は <code>-lm</code> を指定してください。</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="nb">cd</span><span class="w"> </span>week11/exercises
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="nb">cd</span><span class="w"> </span>week11/basics
 </span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>gcc<span class="w"> </span>exe11_l_4.c<span class="w"> </span>-o<span class="w"> </span>exe11_l_4<span class="w"> </span>-lm
 </span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>./exe11_l_4
 </span></code></pre></div>
 <h2 id="5">基礎演習5：サイコロの出目を数える（デバッグ）<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
-<p><strong>ファイル名：<code>week11/exercises/exe11_l_5.c</code></strong></p>
+<p><strong>ファイル名：<code>week11/basics/exe11_l_5.c</code></strong></p>
 <p>サイコロを指定回数振り、各出目の回数を表示するプログラムです。現在は6が出ず、1～6のサイコロを正しく再現できません。乱数の範囲と配列の添字を確認して修正してください。</p>
 <p>入力する回数は1～1000とします。</p>
 <div class="language-c highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;stdio.h&gt;</span>
@@ -7193,13 +7222,13 @@
         
         
           
-          <a href="../../units/practical-guides/index.html" class="md-footer__link md-footer__link--next" aria-label="次: 演習の共通資料">
+          <a href="./11_library_basic2.html" class="md-footer__link md-footer__link--next" aria-label="次: 第11回 基礎演習2：文字列の長さと実行時間の比較">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 次
               </span>
               <div class="md-ellipsis">
-                演習の共通資料
+                第11回 基礎演習2：文字列の長さと実行時間の比較
               </div>
             </div>
             <div class="md-footer__button md-icon">

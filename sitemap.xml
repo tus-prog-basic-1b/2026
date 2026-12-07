@@ -226,6 +226,9 @@
         <loc>https://tus-prog-basic-1b.github.io/2026/12_structs/basics/12_struct_basic.html</loc>
       </url>
       <url>
+        <loc>https://tus-prog-basic-1b.github.io/2026/12_structs/basics/12_struct_basic_answer.html</loc>
+      </url>
+      <url>
         <loc>https://tus-prog-basic-1b.github.io/2026/units/practical-guides/index.html</loc>
       </url>
       <url>
@@ -350,5 +353,8 @@
       </url>
       <url>
         <loc>https://tus-prog-basic-1b.github.io/2026/12_structs/exercises/12_struct_exercise.html</loc>
+      </url>
+      <url>
+        <loc>https://tus-prog-basic-1b.github.io/2026/12_structs/exercises/12_struct_answer.html</loc>
       </url>
 </urlset>

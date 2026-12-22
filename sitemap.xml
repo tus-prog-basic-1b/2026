@@ -250,6 +250,9 @@
         <loc>https://tus-prog-basic-1b.github.io/2026/14_review/lectures/c_review.html</loc>
       </url>
       <url>
+        <loc>https://tus-prog-basic-1b.github.io/2026/14_review/lectures/c_review_answer.html</loc>
+      </url>
+      <url>
         <loc>https://tus-prog-basic-1b.github.io/2026/units/practical-guides/index.html</loc>
       </url>
       <url>
@@ -392,5 +395,8 @@
       </url>
       <url>
         <loc>https://tus-prog-basic-1b.github.io/2026/14_review/exercises/c_mark_practice.html</loc>
+      </url>
+      <url>
+        <loc>https://tus-prog-basic-1b.github.io/2026/14_review/exercises/c_mark_practice_answers.html</loc>
       </url>
 </urlset>
